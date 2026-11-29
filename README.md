@@ -42,10 +42,25 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.48.0
-Stand: 28.11.2026
+Aktuelle Version: 1.49.0
+Stand: 29.11.2026
 
 ## Versionsinfo
+
+### Version 1.49.0 - 29.11.2026
+
+Ergänzt:
+
+- Die am 29.11.2026 verifizierte OpenAI-Dokumentation zur regionalen Datenresidenz für neue API-Projekte: Berechtigte Organisations-Owner können eine feste Region wählen oder in einem neuen Global-Projekt datenresidenzabhängige Verarbeitung je Request aktivieren. Da die Konfiguration nach Herstellerangabe zwischen Speicherung sowie Speicherung und Verarbeitung unterscheidet, verlangen Checkliste, DSFA-Vorlage und KI-Richtlinie nun eine projektbezogene Prüfung von Region, Projektart, tatsächlichem Hostnamen, Modellen und Endpunkten ([OpenAI: API-Projekte verwalten](https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform), [ChatGPT Enterprise and Edu release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)).
+- Die am 29.11.2026 verifizierte Anthropic-Beta `Install an artifact as an app`: In Enterprise ist sie erst nach Owner-Aktivierung verfügbar; installierte Artefakte können dieselben Claude- und Connector-Zugriffe wie das Ausgangsartefakt nutzen und nach ausdrücklicher Freigabe Betriebssystemfunktionen verwenden. `Full access to this computer` kann laut Anthropic Programme ausführen sowie Dateien lesen, ändern oder löschen. Checkliste, DSFA-Vorlage und KI-Richtlinie verlangen deshalb eine getrennte Freigabe von Artefakt-Herkunft, Connectoren, Betriebssystemrechten, verwalteten Geräten und Deinstallation ([Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.48.0 - 28.11.2026
 
