@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.49.0
-Stand: 29.11.2026
+Aktuelle Version: 1.49.1
+Stand: 30.11.2026
 
 ## Versionsinfo
+
+### Version 1.49.1 - 30.11.2026
+
+Ergänzt:
+
+- Keine Inhalte ergänzt.
+
+Geändert:
+
+- Die Terminangabe zur gemeinsamen Anthropic-Plugins-Oberfläche präzisiert: Der Rollout beginnt laut aktueller Herstellerdokumentation am 30.11.2026 für Team-Pläne; Enterprise-Pläne folgen in den darauffolgenden Wochen. Eine Freigabe ist daher erst nach Prüfung der für die jeweilige Organisation tatsächlich ausgerollten Oberfläche vorzunehmen ([Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)).
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.49.0 - 29.11.2026
 
@@ -304,7 +318,7 @@ Entfernt:
 
 Ergänzt:
 
-- Checkliste, DSFA-Vorlage und KI-Richtlinie um einen Anthropic-Enterprise-Prüfpunkt für die Zusammenführung von Plugins, Skills und Connectoren ergänzt: Die Umstellung ist für Enterprise ab 30.11.2026 vorgesehen. Sind Skills dann deaktiviert, werden laut Anthropic auch Plugins in Claude Desktop blockiert; Cloud-Codeausführung und Dateierstellung sind Voraussetzung für Plugins. Bestehende Connectoren werden beim Entfernen eines Plugin-Pakets nicht automatisch getrennt. Daher sind Freigabeentscheidung, getrennte Connector-Trennung sowie die Auswirkung der Skills-/Plugins-Einstellung auf Claude Desktop zu dokumentieren. In HIPAA-Konfigurationen deckt der BAA laut Anthropic Connectoren, Plugins und Skills nicht ab ([Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)).
+- Checkliste, DSFA-Vorlage und KI-Richtlinie um einen Anthropic-Enterprise-Prüfpunkt für die Zusammenführung von Plugins, Skills und Connectoren ergänzt: Der zunächst für den 30.11.2026 auch für Enterprise erwartete Termin wurde laut Hersteller später präzisiert; der Rollout beginnt an diesem Tag für Team-Pläne und erreicht Enterprise erst in den darauffolgenden Wochen. Sind Skills deaktiviert, werden laut Anthropic auch Plugins in Claude Desktop blockiert; Cloud-Codeausführung und Dateierstellung sind Voraussetzung für Plugins. Bestehende Connectoren werden beim Entfernen eines Plugin-Pakets nicht automatisch getrennt. Daher sind Freigabeentscheidung, getrennte Connector-Trennung sowie die Auswirkung der Skills-/Plugins-Einstellung auf Claude Desktop zu dokumentieren. In HIPAA-Konfigurationen deckt der BAA laut Anthropic Connectoren, Plugins und Skills nicht ab ([Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)).
 
 Geändert:
 
