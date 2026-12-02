@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.49.1
-Stand: 30.11.2026
+Aktuelle Version: 1.50.0
+Stand: 02.12.2026
 
 ## Versionsinfo
+
+### Version 1.50.0 - 02.12.2026
+
+Ergänzt:
+
+- Die am 02.12.2026 verifizierte Anthropic-Beta der neuen `Projects` für Team und Enterprise: Sie führt pro Projekt parallele Threads in der Cloud aus; die Threads teilen Anweisungen, Cloud-Threads starten zusätzlich mit Projekt-Memory, und die Projektdateien liegen im `Context`. Für Enterprise bleibt die Funktion während der Beta standardmäßig aus; sie setzt `Chat and Cowork unified` sowie Claude-Code-Cloud-Sessions voraus und ist unter anderem für HIPAA-, ZDR-, CMEK- und bestimmte kundenspezifische Retention-Konfigurationen nicht verfügbar. Da Datenexporte die neue Projects-Version noch nicht enthalten, verlangen Checkliste, DSFA-Vorlage und Richtlinie eine getrennte Freigabe und Nachweisbewertung ([Anthropic: Neue Projects für Team und Enterprise verwalten](https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.49.1 - 30.11.2026
 
