@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.50.0
-Stand: 02.12.2026
+Aktuelle Version: 1.51.0
+Stand: 03.12.2026
 
 ## Versionsinfo
+
+### Version 1.51.0 - 03.12.2026
+
+Ergänzt:
+
+- Die am 02.12.2026 veröffentlichte EU-Kommissionsinformation zu den seit diesem Tag geltenden zusätzlichen Verboten nach Art. 5 KI-VO: Systeme, die nicht-einvernehmliche intime oder sexuell explizite Inhalte identifizierbarer natürlicher Personen erzeugen oder manipulieren, sowie Systeme, die Material oder Darbietungen im Sinn der Richtlinie 2011/93/EU erzeugen oder manipulieren, dürfen in der EU nicht in Verkehr gebracht, in Betrieb genommen oder verwendet werden. Checkliste, DSFA-Vorlage und KI-Richtlinie verlangen deshalb eine dokumentierte Ausschlussprüfung; der gleichzeitig veröffentlichte Leitlinienzusatz befindet sich noch in Konsultation bis 08.01.2027 und ist kein finaler Auslegungsmaßstab ([Europäische Kommission: Verbot von KI-"Nudification"-Apps](https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply), [Konsultation zum Leitlinienzusatz](https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.50.0 - 02.12.2026
 
