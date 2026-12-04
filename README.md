@@ -42,10 +42,25 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.51.0
-Stand: 03.12.2026
+Aktuelle Version: 1.52.0
+Stand: 04.12.2026
 
 ## Versionsinfo
+
+### Version 1.52.0 - 04.12.2026
+
+Ergänzt:
+
+- Die am 03.12.2026 veröffentlichte OpenAI-Steuerung für periodische Neuanmeldungen: Global Admins können für berechtigte Mandanten die Anmeldehäufigkeit für ChatGPT, API Platform, Ads und Admin Console festlegen; die Steuerung erfasst nur Mitglieder mit E-Mail-Adresse auf einer verifizierten Mandantendomain. Checkliste, DSFA-Vorlage und Richtlinie verlangen daher Intervall, Geltungsbereich und Ausnahmen als eigene Governance-Entscheidung ([ChatGPT Enterprise and Edu release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)).
+- Die am 01. und 02.12.2026 veröffentlichten Anthropic-Kontrollen: `auto-connect` verbindet auf berechtigten Team-/Enterprise-Plänen passende Mitglieder bei Erstnutzung unterstützter Connectoren ohne eigenen Login- oder Einwilligungsschritt; Claude prüft laut Anthropic nur Organisationsmitgliedschaft, nicht SSO, MFA oder die Connector-Anmelderegeln. Außerdem können Team-/Enterprise-Owner den mobilen Claude-Zugriff einschränken oder blockieren; die Einstellung erfasst jedoch weder Claude im mobilen Browser noch Claude Desktop. Die drei Dokumente verlangen deshalb eine gesonderte Freigabe dieser Verbindungs- und Gerätepfade ([Anthropic: Claude auto-connect](https://claude.com/changelog/claude-auto-connect-is-generally-available), [Anthropic: Mobile-App-Zugriff steuern](https://claude.com/changelog/control-claude-mobile-access)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.51.0 - 03.12.2026
 
