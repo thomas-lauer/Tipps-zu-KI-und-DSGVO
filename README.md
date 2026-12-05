@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.52.0
-Stand: 04.12.2026
+Aktuelle Version: 1.53.0
+Stand: 05.12.2026
 
 ## Versionsinfo
+
+### Version 1.53.0 - 05.12.2026
+
+Ergänzt:
+
+- Die am 04.12.2026 veröffentlichte Anthropic-Beta `File checks` für Claude Enterprise: Ausgewählte Uploads auf `claude.ai` können vor Speicherung und vor Übergabe an Claude an einen kundenseitigen AI-Security-Server zur Allow-/Deny-Entscheidung übermittelt werden. Die Prüfung deckt jedoch laut Hersteller nicht alle Upload- und Datenpfade ab, insbesondere nicht Claude Code, Cowork, Cloud-Sessions, Dateiabrufe oder -übertragungen über Connectoren, synchronisierten Text sowie eingefügten Text. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine gesonderte Freigabe von Empfänger, übermittelten Datei- und Metadaten, Fail-Handling, Umfang und verbleibenden Ausnahmen ([Anthropic: File checks (beta)](https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks), [Anthropic: Inference hooks](https://platform.claude.com/docs/en/manage-claude/inference-hooks)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.52.0 - 04.12.2026
 
