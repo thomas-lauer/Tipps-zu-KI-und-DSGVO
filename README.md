@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.53.0
-Stand: 05.12.2026
+Aktuelle Version: 1.54.0
+Stand: 06.12.2026
 
 ## Versionsinfo
+
+### Version 1.54.0 - 06.12.2026
+
+Ergänzt:
+
+- Die für den 10.12.2026 angekündigte Standardaktivierung von `Claude in Academy` für Team- und Enterprise-Organisationen ohne zuvor gesetzte Entscheidung: Berechtigte Mitglieder können dort Lernfragen stellen und erhalten Antworten unter Berücksichtigung der aktuellen Academy-Seite und des Kursfortschritts. Anthropic beschreibt Fragen und Antworten als nicht in Chat-Historie oder Memory gespeichert und nicht für Modelltraining genutzt, jedoch für eine begrenzte Zeit zu Sicherheitszwecken vorgehalten. Änderungen an der Einstellung werden laut Anbieter in der Compliance API protokolliert; Academy-Reports enthalten außerdem E-Mail-Adresse oder Claude-Account-ID, Kursstatus und Abschlussdaten. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb vor dem 10.12.2026 eine dokumentierte Aktivierungsentscheidung, eine Bewertung dieser Datenflüsse und eine interne Transparenz über die Lernreports ([Anthropic: Claude in Academy verwalten](https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.53.0 - 05.12.2026
 
