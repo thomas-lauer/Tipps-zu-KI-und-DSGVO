@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.54.0
-Stand: 06.12.2026
+Aktuelle Version: 1.55.0
+Stand: 08.12.2026
 
 ## Versionsinfo
+
+### Version 1.55.0 - 08.12.2026
+
+Ergänzt:
+
+- Die am 07.12.2026 veröffentlichte Read-only-GitHub-Freigabe für `Claude Tag` auf Team- und Enterprise-Plänen: Admins können Repository-Zugriff für Slack-Kanäle auf Lesen begrenzen. Damit kann Claude Fragen zum Repository beantworten, aber weder Änderungen pushen noch Pull Requests eröffnen, soweit keine weitere Berechtigung dies erlaubt. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine repositorybezogene Dokumentation der gewählten Berechtigungsstufe und der separat erteilten weitergehenden Rechte ([Anthropic: Claude Tag mit schreibgeschütztem GitHub-Zugriff](https://claude.com/changelog/claude-tag-read-only-github-access)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.54.0 - 06.12.2026
 
