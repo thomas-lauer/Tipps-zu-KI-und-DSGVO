@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.55.0
-Stand: 08.12.2026
+Aktuelle Version: 1.56.0
+Stand: 09.12.2026
 
 ## Versionsinfo
+
+### Version 1.56.0 - 09.12.2026
+
+Ergänzt:
+
+- Die am 02.12.2026 für Claude Enterprise allgemein verfügbar gewordene Sperre von Microsoft-Purview-Sensitivitätslabels: Ein Owner kann ausgewählte Labels für den Microsoft-365-Connector und Claude für Word, Excel, PowerPoint sowie Outlook blockieren. Die Funktion ist standardmäßig deaktiviert, arbeitet laut Anthropic nur nach bestem Bemühen und ersetzt keine eigenen Zugriffskontrollen. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine dokumentierte Aktivierungsentscheidung, die Labelauswahl, die betroffenen Oberflächen und ergänzende Kontrollen ([Anthropic: Sensitivitätslabel-Sperrung](https://claude.com/changelog/sensitivity-label-blocking-generally-available)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.55.0 - 08.12.2026
 
