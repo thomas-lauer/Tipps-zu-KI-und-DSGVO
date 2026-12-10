@@ -42,10 +42,25 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.56.0
-Stand: 09.12.2026
+Aktuelle Version: 1.57.0
+Stand: 10.12.2026
 
 ## Versionsinfo
+
+### Version 1.57.0 - 10.12.2026
+
+Ergänzt:
+
+- Die seit 09.12.2026 schrittweise Standardaktivierung bislang deaktivierter Microsoft-365-`write tools` für berechtigte Claude-Team- und -Enterprise-Organisationen, die den Connector vor dem 09.11.2026 erstmals hinzugefügt haben: Nicht von Admins blockierte Werkzeuge werden auf `Always ask` gesetzt. Bereits blockierte Werkzeuge bleiben blockiert; gespeicherte `Always allow`-Einstellungen können jedoch wieder wirksam werden. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine erneute Prüfung der Werkzeugzustände und Freigabewege, insbesondere vor automatischer Genehmigung oder geplanten Aufgaben ([Anthropic: Microsoft-365-Schreibwerkzeuge](https://claude.com/changelog/microsoft-365-write-tools-turning-on)).
+- Die allgemeine Verfügbarkeit des Claude-Enterprise-`Security Center`: Die Ansicht zeigt Konfigurationswerte und Empfehlungen für Chat, Cowork und Claude Code, ist jedoch ausdrücklich keine Zertifizierung oder Garantie der Rechtskonformität. Ergänzt wurden außerdem kontrollierte Permission Policies für Claude Managed Agents; ohne explizite Policy sind Agent- und Custom-Tools laut Anthropic standardmäßig `always_allow`, MCP-Toolsets dagegen `always_ask` ([Anthropic: Security Center](https://claude.com/changelog/security-center-is-generally-available), [Anthropic: Permission policies](https://platform.claude.com/docs/en/managed-agents/permission-policies)).
+
+Geändert:
+
+- Der bisherige Beta-Hinweis zum Claude-`Security center` wurde auf den allgemein verfügbaren Stand aktualisiert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.56.0 - 09.12.2026
 
