@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.57.0
-Stand: 10.12.2026
+Aktuelle Version: 1.58.0
+Stand: 15.12.2026
 
 ## Versionsinfo
+
+### Version 1.58.0 - 15.12.2026
+
+Ergänzt:
+
+- Die seit 11.12.2026 dokumentierte Löschfunktion der Anthropic-Compliance-API für die neue `Projects`-Experience: Sie kann Projekte und Projektdateien löschen; damit werden auch zugehörige Remote-Sessions entfernt, was fortlaufende Chats beeinträchtigen kann. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb einen dokumentierten Export- und Löschprozess mit klarer Prüfung der betroffenen Projektdateien, Remote-Sessions und weiterlaufenden Unterhaltungen ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.57.0 - 10.12.2026
 

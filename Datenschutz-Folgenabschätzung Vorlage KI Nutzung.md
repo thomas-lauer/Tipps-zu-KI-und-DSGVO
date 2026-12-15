@@ -448,6 +448,7 @@ Erneute Prüfung bei:
 - Modellwechsel
 - Aktivierung oder Änderung von Chat-Suche/Memory/Projektwissen
 - neuer Funktion wie Konnektoren, Computer Use, Cowork oder RAG
+- Nutzung der neuen Anthropic-`Projects`-Experience oder Änderung ihres Export- und Löschprozesses; seit 11.12.2026 kann die Compliance API Projekte und Projektdateien einschließlich zugehöriger Remote-Sessions löschen, was fortlaufende Chats beeinträchtigen kann. Aufbewahrungspflichten, Exportbedarf und betroffene Unterhaltungen sind vorher zu prüfen ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - neuem Anthropic-Modell mit `covered model`-Status oder geänderter Retention-Pflicht
 - Nutzung neuer Web-Scraping-Quellen oder fremder Trainingsdatensätze
 - neue Anonymisierungsmethode oder geänderte Re-Identifikationsbewertung

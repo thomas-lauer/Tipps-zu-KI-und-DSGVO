@@ -440,6 +440,8 @@ Quellen: [OpenAI Data controls](https://developers.openai.com/api/docs/guides/yo
 
 58. Für `Claude Tag`-GitHub-Zugriff auf Team- und Enterprise-Plänen je Repository die minimal erforderliche Berechtigungsstufe festlegen: Die am 07.12.2026 veröffentlichte Einstellung `Read-only` erlaubt Fragen zum Repository, aber keine Pushes oder Pull Requests, soweit nicht eine weitere Berechtigung erteilt wurde. Daher Read-only-Zugriff, zulässige Slack-Kanäle und jede getrennte Schreibberechtigung dokumentieren ([Anthropic: Claude Tag mit schreibgeschütztem GitHub-Zugriff](https://claude.com/changelog/claude-tag-read-only-github-access)).
 
+59. Für die neue Anthropic-`Projects`-Experience einen gesonderten Export- und Löschprozess festlegen: Seit 11.12.2026 kann die Compliance API Projekte und Projektdateien löschen. Dabei löscht Anthropic auch die zugehörigen Remote-Sessions; dies kann fortlaufende Chats beeinträchtigen. Vor der Löschung daher Aufbewahrungspflichten, Exportbedarf, betroffene Projektdateien, Remote-Sessions und weiterlaufende Unterhaltungen dokumentiert prüfen ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview)).
+
 ## 16. KI-VO-Kurzcheck zusätzlich zur DSGVO
 
 Die KI-Verordnung ersetzt die DSGVO nicht. Für jeden KI-Einsatz sollte separat dokumentiert werden:
