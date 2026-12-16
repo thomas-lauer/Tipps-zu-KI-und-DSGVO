@@ -238,6 +238,7 @@ Offene Rechtsfragen:
 | Claude-Enterprise-`Security Center`: Berechtigter Nutzerkreis, gezeigte Konfigurationswerte und Empfehlungen dokumentiert; nicht als Compliance-Zertifizierung behandelt |  |
 | Claude-Microsoft-365-`write tools`: Connector-Ersteinrichtung vor/nach 09.11.2026, Admin-Blockierungen, `Always ask`-/`Always allow`-Zustände, automatisierte Aufgaben und berechtigte Gruppen bewertet |  |
 | Claude-Managed-Agents: Tool-Inventar und Permission Policy je Agent-, MCP- und Custom-Toolset sowie kontrollierte Ausführung von Custom-Tool-Aufrufen dokumentiert |  |
+| Claude Desktop in Anthropic-`3P`-Setups: Sandbox-Ausnahmeliste, `Always allow` für ändernde Connector-Aktionen und lokal gespeicherte interaktive Artefakte getrennt bewertet und freigegeben ([Anthropic: Also shipped December 7–11](https://claude.com/changelog/also-shipped-december-7-2026)) |  |
 | Anthropic-Connector-Governance: `verified-domain`-Sperre, `Enterprise-managed auth`, Rollen-/Scope-Zuweisung und serverseitige Durchsetzung bewertet |  |
 | Anthropic-Plugins-/Skills-Rollout bewertet: Beginn am 30.11.2026 für Team, Enterprise erst in den darauffolgenden Wochen; tatsächlichen Organisations-Rollout, gemeinsame Oberfläche, blockierende Skills-Off-Einstellung in Claude Desktop, erforderliche Cloud-Codeausführung/Dateierstellung und getrennte Connector-Trennung dokumentiert ([Manage plugins, skills, and connectors from one Plugins page](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page)) |  |
 | Claude-`Install as app` bewertet: Organisationsfreigabe, App-Herkunft, Connectorzugriff, Betriebssystemrechte und Löschweg dokumentiert ([Install an artifact as an app](https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app)) |  |
@@ -448,6 +449,7 @@ Erneute Prüfung bei:
 - Modellwechsel
 - Aktivierung oder Änderung von Chat-Suche/Memory/Projektwissen
 - neuer Funktion wie Konnektoren, Computer Use, Cowork oder RAG
+- Anthropic-`3P`-Setup mit geänderter Sandbox-Ausnahmeliste, `Always allow` für ändernde Connector-Aktionen oder lokal gespeicherten interaktiven Artefakten ([Anthropic: Also shipped December 7–11](https://claude.com/changelog/also-shipped-december-7-2026))
 - Nutzung der neuen Anthropic-`Projects`-Experience oder Änderung ihres Export- und Löschprozesses; seit 11.12.2026 kann die Compliance API Projekte und Projektdateien einschließlich zugehöriger Remote-Sessions löschen, was fortlaufende Chats beeinträchtigen kann. Aufbewahrungspflichten, Exportbedarf und betroffene Unterhaltungen sind vorher zu prüfen ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - neuem Anthropic-Modell mit `covered model`-Status oder geänderter Retention-Pflicht
 - Nutzung neuer Web-Scraping-Quellen oder fremder Trainingsdatensätze

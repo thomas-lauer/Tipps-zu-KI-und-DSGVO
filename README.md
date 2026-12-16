@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.58.0
-Stand: 15.12.2026
+Aktuelle Version: 1.59.0
+Stand: 16.12.2026
 
 ## Versionsinfo
+
+### Version 1.59.0 - 16.12.2026
+
+Ergänzt:
+
+- Die am 12.12.2026 veröffentlichte Anthropic-Steuerung für Claude Code und Claude Desktop in Drittanbieter-Setups (`3P`): Administratoren können verhindern, dass Mitglieder Kommandos zur Sandbox-Ausnahmeliste hinzufügen. In Claude Desktop können sie außerdem `Always allow` für ändernde Connector-Aktionen und die Erstellung lokal gespeicherter interaktiver Artefakte deaktivieren. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine gesonderte Freigabe dieser Ausnahmen, Connector-Aktionen und lokalen Artefakte; die Dokumentation gilt nur für die von Anthropic genannten 3P-Setups ([Anthropic: Also shipped December 7–11](https://claude.com/changelog/also-shipped-december-7-2026)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.58.0 - 15.12.2026
 
