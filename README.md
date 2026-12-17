@@ -42,10 +42,25 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.59.0
-Stand: 16.12.2026
+Aktuelle Version: 1.60.0
+Stand: 17.12.2026
 
 ## Versionsinfo
+
+### Version 1.60.0 - 17.12.2026
+
+Ergänzt:
+
+- Die am 16.12.2026 dokumentierte OpenAI-Steuerung mehrerer Identity Provider für SSO: Global Admins können für ChatGPT und die API Platform getrennte Standard-IdPs sowie die je ChatGPT-Workspace zulässigen Provider festlegen und bei einer Migration einen bestehenden Provider parallel zum Test eines neuen Providers aktiv lassen. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine je Workspace und API-Organisation dokumentierte IdP-, Migrations- und Zugriffskonfiguration ([OpenAI: ChatGPT Enterprise and Edu release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)).
+- Die allgemeine Verfügbarkeit von Anthropic-`MCP tunnels` für Claude Enterprise: Sie verbinden private MCP-Server ohne eingehende Firewall-Freigaben; die Tunnel-Software läuft in der kundeneigenen Infrastruktur. Die Funktion ist laut Anthropic nicht für HIPAA-ready-Organisationen verfügbar, und Research-Preview-Tunnel werden nicht automatisch übernommen. Zusätzlich wurde für Claude Desktop in Drittanbieter-Setups (`3P`) ergänzt, dass Datei-Upload und -Download zu allen verwalteten HTTP-MCP-Servern jeweils standardmäßig deaktiviert sind und nur organisationsweit für diese Servergruppe aktiviert werden können. Daher sind Tunnel- bzw. Serverinventar, Trust-Grenzen, Migrationsweg und je Übertragungsrichtung eine ausdrückliche Freigabe zu dokumentieren ([Anthropic: MCP tunnels](https://claude.com/changelog/mcp-tunnels-is-generally-available), [Anthropic: Dateiübertragungen mit verwalteten MCP-Servern](https://claude.com/changelog/desktop-3p-mcp-file-transfers)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.59.0 - 16.12.2026
 
