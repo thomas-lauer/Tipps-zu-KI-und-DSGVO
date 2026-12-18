@@ -379,6 +379,7 @@ Vor Freigabe eines KI-Tools müssen geprüft werden:
 - Anbindungsarchitektur für private MCP-Server oder REST-Ziele: öffentliche Freigabe, VPN/Peering oder enge Tunnel-Lösung; Begründung und Freigabe dokumentieren
 - featurebezogene Retention, z. B. Background Mode, standardmäßiges Extended Prompt Caching ohne ZDR, Hosted Containers, Message Batches, Audit Logs oder Vector Stores
 - cloudseitiger Verbindungsweg bei Anthropic-`custom connectors`/remote MCP statt bloßer Annahme eines lokalen Desktop-Datenpfads
+- bei `Claude Data`: getrennte Aktivierungsentscheidung für zertifizierte Abfragen und Live-Sharing, zugelassene Datenquellen und Abfragen, Empfängerkreis sowie das Risiko, dass Dashboard-Empfänger Ergebnisse aus den Verbindungen der teilenden Person ohne eigenen Datenquellenzugriff sehen können ([Anthropic: Claude Data certified queries and live sharing](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga))
 - autonome Agentik-Orchestrierung, z. B. Anthropic-`scheduled deployments`, Deployment-Run-Historie/Webhooks sowie Dateien-, GitHub-, Memory- und Vault-Einbindung
 - verfügbare Remote-Session-Kontrollen für Claude Cowork wie `network-access policy`, Trusted Devices, Approval-Vorgaben sowie MDM-Sperren für lokale MCP-Server/Desktop Extensions
 - neue Anthropic-`Projects`-Beta: parallele Cloud-Threads mit gemeinsamer Projektanweisung, Memory und `Context`, erforderliche Cloud-Sessions/Rollen sowie fehlende Datenexport-Abdeckung
@@ -516,6 +517,7 @@ Diese Richtlinie wird mindestens jährlich und bei wesentlichen Änderungen aktu
 - neues Modell
 - neues Anthropic-`covered model` oder geänderte modellbezogene Retention-Pflicht
 - Aktivierung von Chat-Suche/Memory, Projektwissen, Konnektoren oder MCP
+- Aktivierung oder Änderung von `Claude Data`, zertifizierten Abfragen oder Live-Sharing
 - Aktivierung von Claude-Cowork-Remote-Sessions oder Microsoft-365-Connector-`write tools`
 - Nutzung neuer Web-Scraping-Quellen oder fremder Trainingsdatensätze
 - neue Anonymisierungsmethode oder geänderte Re-Identifikationsbewertung

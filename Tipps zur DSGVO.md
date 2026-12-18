@@ -80,6 +80,10 @@ Bei Claude können Owner seit dem 02.12.2026 den mobilen Zugriff für Team- und 
 
 Anthropic beschreibt außerdem `auto-connect` für berechtigte Team- und Enterprise-Pläne: Aktiviert ein Admin dies pro unterstütztem Connector mit Claude als Identitätsquelle, werden Mitglieder mit passendem E-Mail-Konto bei der ersten Nutzung ohne eigenen Login- oder Einwilligungsschritt verbunden. Laut Anthropic prüft Claude dabei nur die Organisationsmitgliedschaft, nicht SSO, MFA oder die Anmelderegeln des Connectors. Eine Freigabe muss daher Connector, berechtigte Personengruppe, Datenumfang, Nebenbedingungen des Zielsystems und Widerrufsweg ausdrücklich erfassen ([Anthropic: Claude auto-connect](https://claude.com/changelog/claude-auto-connect-is-generally-available)).
 
+## 1k. `Claude Data` und Dashboard-Freigaben getrennt steuern
+
+Anthropic dokumentiert seit dem 17.12.2026 für `Claude Data` zertifizierte Abfragen und Live-Sharing. Bei Team sind beide Funktionen standardmäßig aktiviert. Für die meisten Enterprise-Organisationen sollen zertifizierte Abfragen am 06.01.2027 standardmäßig aktiviert werden; Live-Sharing bleibt dort standardmäßig deaktiviert. Ist Live-Sharing aktiviert, sehen Personen, die ein geteiltes Dashboard öffnen, Ergebnisse aus den Verbindungen der teilenden Person, auch wenn sie keinen eigenen Zugriff auf die Datenquelle haben. Vor der Aktivierung sind daher Datenquellen, zulässige Abfragen, Empfängerkreis, Datenkategorien, Berechtigungs- und Löschkonzept sowie die interne Transparenz gesondert festzulegen. Zertifizierte Abfragen sind kein Ersatz für diese Berechtigungsprüfung ([Anthropic: Claude Data certified queries and live sharing](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga)).
+
 ## 2. Keine sensiblen Daten in Consumer-KI
 
 Nicht eingeben:
@@ -331,6 +335,7 @@ Vor Freigabe eines KI-Tools beantworten:
 - Falls GPAI-Modelle bereitgestellt werden: Ist dokumentiert, ob der Anbieter in der aktuellen EU-Liste als Signatory des GPAI Code of Practice geführt wird, ohne dies mit DSGVO-, Transfer- oder Feature-Compliance gleichzusetzen? `OpenAI` und `Anthropic` erscheinen dort derzeit ([The General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai)).
 - Gibt es Audit-Logs, wer darf sie exportieren, wie lange reichen sie zurück und enthalten sie Chat-/Projektinhalte oder nur Identifier/Metadaten?
 - Werden Konnektoren, MCP-Server, Chat-Suche, Memory oder Projektwissen genutzt, und welche eigenen Speicher-/Transferregeln gelten dort?
+- Falls `Claude Data` genutzt wird: Sind zertifizierte Abfragen und Live-Sharing getrennt freigegeben, und sind Datenquellen, betroffene Abfragen, Empfängerkreis, Datenkategorien sowie die Möglichkeit bewertet, dass Dashboard-Empfänger Ergebnisse aus Verbindungen der teilenden Person ohne eigenen Datenquellenzugriff sehen können ([Anthropic: Claude Data certified queries and live sharing](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga))?
 - Werden bei Anthropic `custom connectors` oder remote MCP genutzt, und ist dokumentiert, dass die Verbindung zum MCP-Server von Anthropic-Servern statt vom lokalen Gerät ausgeht ([Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp))?
 - Werden öffentliche Webdaten, gescrapte Datensätze oder fremde Trainingskorpora genutzt, und sind dafür Rechtsgrundlage, Transparenz, Quellen-/Widerspruchsmanagement, Datenminimierung, Validierung und eine etwaige Art.-9-Ausnahme dokumentiert?
 - Sind angeblich anonymisierte Datensätze anhand eines dokumentierten Re-Identifikationschecks bewertet, statt nur direkte Identifikatoren zu entfernen?

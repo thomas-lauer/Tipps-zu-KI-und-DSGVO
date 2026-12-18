@@ -42,10 +42,24 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.60.0
-Stand: 17.12.2026
+Aktuelle Version: 1.61.0
+Stand: 18.12.2026
 
 ## Versionsinfo
+
+### Version 1.61.0 - 18.12.2026
+
+Ergänzt:
+
+- Die am 17.12.2026 veröffentlichte Anthropic-Funktion `Claude Data`: Für Team sind zertifizierte Abfragen und Live-Sharing standardmäßig aktiviert; für die meisten Enterprise-Organisationen werden zertifizierte Abfragen laut Anthropic am 06.01.2027 standardmäßig aktiviert, während Live-Sharing bei Enterprise standardmäßig deaktiviert bleibt. Bei aktiviertem Live-Sharing können Personen, die ein Dashboard öffnen, Ergebnisse aus den Verbindungen der teilenden Person sehen, auch wenn sie keinen Zugriff auf die Datenquelle haben. Checkliste, DSFA-Vorlage und Richtlinie verlangen deshalb eine getrennte Freigabe von Claude Data, zertifizierten Abfragen und Live-Sharing sowie eine Prüfung der Empfänger, Datenquellen, Abfragen und organisatorischen Transparenz ([Anthropic: Claude Data certified queries and live sharing](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga)).
+
+Geändert:
+
+- Keine bestehenden Inhalte geändert.
+
+Entfernt:
+
+- Keine Inhalte entfernt.
 
 ### Version 1.60.0 - 17.12.2026
 
