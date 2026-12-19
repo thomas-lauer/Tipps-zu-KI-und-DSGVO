@@ -42,10 +42,14 @@ Enthält die Grundlagen der EU-KI-Verordnung: Kontext und Aufbau, Abgrenzung zur
 
 ## Version
 
-Aktuelle Version: 1.61.0
+Aktuelle Version: 1.61.1
 Stand: 18.12.2026
 
 ## Versionsinfo
+
+### Version 1.61.1 - 19.12.2026
+
+- Status und Compliance-Hinweise für Claude-Dateiübertragungen an die aktuelle Herstellerdokumentation angepasst: allgemeine Verfügbarkeit seit 18.12.2026; gesendete und gespeicherte Dateien werden bei aktivierter Enterprise Compliance API in der Regel im Activity Feed erfasst. Verfügbarkeit und Ausschlüsse vor Freigabe prüfen ([Anthropic: Changelog](https://claude.com/changelog/files-now-work-with-connectors), [Anthropic: Help Center](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)).
 
 ### Version 1.61.0 - 18.12.2026
 
@@ -265,7 +269,7 @@ Entfernt:
 
 Ergänzt:
 
-- Die am 24.11.2026 veröffentlichte Anthropic-Beta für Dateiübertragungen zu Connector-Apps: In Team und Enterprise sind Uploads zu sowie Downloads von Connectoren standardmäßig deaktiviert und nur durch Owner oder Primary Owner aktivierbar. Gesendete Dateien werden bei Anthropic temporär verschlüsselt gespeichert; eine Chat- oder Sitzungs-Löschung entfernt weder die Datei beim Connector noch zwingend eine für Safety-Scanning vorgehaltene Kopie. Gesendete Dateien erscheinen auf Enterprise meist im Compliance-Activity-Feed, heruntergeladene Dateien können dagegen fehlen. Checkliste, DSFA-Vorlage und KI-Richtlinie enthalten deshalb einen separaten Freigabe-, Speicher- und Nachweisprüfpunkt ([Anthropic: Dateien zu Connector-Apps senden und daraus speichern](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)).
+- Die am 24.11.2026 veröffentlichte Anthropic-Beta für Dateiübertragungen zu Connector-Apps: In Team und Enterprise sind Uploads zu sowie Downloads von Connectoren standardmäßig deaktiviert und nur durch Owner oder Primary Owner aktivierbar. Gesendete Dateien werden bei Anthropic temporär verschlüsselt gespeichert; eine Chat- oder Sitzungs-Löschung entfernt weder die Datei beim Connector noch zwingend eine für Safety-Scanning vorgehaltene Kopie. Der damalige Hinweis zur Erfassung heruntergeladener Dateien ist überholt; den aktuellen Stand siehe Version 1.61.1. Checkliste, DSFA-Vorlage und KI-Richtlinie enthalten deshalb einen separaten Freigabe-, Speicher- und Nachweisprüfpunkt ([Anthropic: Dateien zu Connector-Apps senden und daraus speichern](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)).
 
 Geändert:
 
